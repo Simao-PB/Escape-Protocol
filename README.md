@@ -35,7 +35,6 @@ Ao longo do jogo recebes **dicas contextuais** e objetivos no ecrã. As luzes de
 | 05 | Sala do Reator | Puzzle do reator |
 | 06 | Conduta | Corredor de acesso ao cockpit |
 | 07 | Cockpit | Controlos finais da nave |
-| 08 | Duto | Passagem lateral de manutenção |
 
 O layout base foi gerado de forma procedimental com o script Python para Blender [`nave_libertas_v3.py`](nave_libertas_v3.py).
 
